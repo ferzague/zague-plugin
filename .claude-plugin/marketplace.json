@@ -1,0 +1,25 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "zague-marketplace",
+  "description": "ZAGUE v3.0 — Sistema de Inteligencia Critica Diamante. Engineering excellence protocol with approval gates, anti-loop, architecture design, and token compression. Built for zero-defect software delivery.",
+  "owner": {
+    "name": "Fernando Zague",
+    "email": "ferzague@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "zague",
+      "description": "ZAGUE v3.0 — Complete engineering protocol: approval gate, anti-loop, 5-Why analysis, schema-DB contract, deploy checklist + ARQUITETO (8-phase architecture, ADR, adversarial review) + CAVEMAN (65-75% token compression)",
+      "version": "3.0.0",
+      "author": {
+        "name": "Fernando Zague",
+        "email": "ferzague@gmail.com"
+      },
+      "source": "./plugins/zague",
+      "homepage": "https://github.com/ferzague/zague-plugin",
+      "category": "development",
+      "tags": ["engineering", "architecture", "anti-loop", "quality", "protocol", "brazil"],
+      "keywords": ["zague", "engenharia", "arquitetura", "qualidade", "protocol", "gate", "approval"]
+    }
+  ]
+}

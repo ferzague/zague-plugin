@@ -1,0 +1,22 @@
+{
+  "name": "zague",
+  "version": "3.0.0",
+  "description": "ZAGUE v3.0 — Sistema de Inteligencia Critica Diamante. Engineering excellence protocol for zero-defect software delivery.",
+  "author": {
+    "name": "Fernando Zague",
+    "email": "ferzague@gmail.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "engineering", "architecture", "anti-loop", "approval-gate",
+    "quality", "protocol", "tdd", "adr", "token-compression"
+  ],
+  "skills": [
+    "./skills/zague/SKILL.md",
+    "./skills/arquiteto/SKILL.md",
+    "./skills/caveman/SKILL.md"
+  ],
+  "hooks": {
+    "SessionStart": "./hooks/startup.py"
+  }
+}
