@@ -31,6 +31,7 @@ irm https://raw.githubusercontent.com/ferzague/zague-plugin/main/plugins/zague/h
 |-------|---------|---------|
 | **ZAGUE** | `/zague` | Engineering protocol — approval gate, anti-loop, 5-Why, deploy checklist |
 | **ARQUITETO** | `/arquiteto` | 8-phase architecture — ADR, multi-perspective review, adversarial self-review |
+| **CLAUDE DESIGN** | `/claude-design` | UI/UX design protocol — design system, tokens, accessibility (WCAG 2.1 AA), component states, adversarial design review |
 | **CAVEMAN** | `/caveman` | 65-75% token compression — terse responses, full technical accuracy |
 
 **Auto-loads on every session** — `[Z]` badge confirms skills are active.
@@ -49,6 +50,7 @@ With ZAGUE:
 - **Gate de Aprovacao** blocks execution until you say APROVADO
 - **AUDIT log** prevents repeating work
 - **8-phase ARQUITETO** catches design flaws before coding
+- **CLAUDE DESIGN** enforces accessibility, tokens, and component consistency
 - **CAVEMAN** cuts response tokens by 65-75%
 
 ---
@@ -79,7 +81,7 @@ Execute → /simplify → Deploy → Update AUDIT
 |------|--------|
 | New feature | `/zague` → `/arquiteto` → Gate → Execute → `/simplify` |
 | Bug fix | `/zague` → Gate → Execute → `/simplify` |
-| Frontend/UI | `/zague` → `/ui-ux-pro-max` → Gate → Execute |
+| Frontend/UI | `/zague` → `/claude-design` → Gate → Execute → `/simplify` |
 | Production deploy | `/zague` → `/security-review` → Gate → Deploy |
 | Long session | `/caveman` active from start |
 
@@ -100,6 +102,14 @@ Execute → /simplify → Deploy → Update AUDIT
 - **ADR Templates**: Architectural Decision Records for important decisions
 - **Adversarial Self-Review**: attack your own code before declaring done
 - **Pragmatic Enforcer**: Pragmatic Score = Necessity/Complexity, target > 1.5
+
+### /claude-design — UI/UX Design Protocol
+- **7 Design Phases**: User Context → Inventory → Visual Hierarchy → Component Design → Accessibility → Adversarial Review → Quality Gate
+- **Design Tokens**: naming conventions, spacing scale, typography scale — no magic values ever
+- **WCAG 2.1 AA Checklist**: contrast, focus, aria, keyboard, reduced-motion
+- **Component States**: default / hover / focus / active / disabled / loading / error — all mandatory
+- **Adversarial Review**: zoom 200%, keyboard-only, screen reader, slow connection, edge data
+- **Commands**: `/claude-design system` · `/claude-design audit <component>` · `/claude-design tokens`
 
 ### /caveman — Token Compression
 - **Modes**: lite / full (default) / ultra

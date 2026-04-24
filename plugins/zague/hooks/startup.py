@@ -12,9 +12,10 @@ CONTEXT = """
 ================================================================
 
 SKILLS CARREGADAS:
-  /zague      → Protocolo obrigatorio antes de toda tarefa
-  /arquiteto  → 8 fases + ADR + adversarial review (features novas)
-  /caveman    → Respostas terse, 65-75% menos tokens
+  /zague         → Protocolo obrigatorio antes de toda tarefa
+  /arquiteto     → 8 fases + ADR + adversarial review (features novas)
+  /claude-design → Design system, acessibilidade, componentes UI (frontend)
+  /caveman       → Respostas terse, 65-75% menos tokens
 
 REGRAS ABSOLUTAS:
   1. Gate de Aprovacao ANTES de executar qualquer coisa
@@ -29,7 +30,7 @@ REGRAS ABSOLUTAS:
 FLUXO PADRAO:
   Feature nova:  /zague → /arquiteto → Gate → Executa → /simplify
   Bug fix:       /zague → Gate → Executa → /simplify
-  Frontend/UI:   /zague → /ui-ux-pro-max → Gate → Executa
+  Frontend/UI:   /zague → /claude-design → Gate → Executa → /simplify
   Deploy prod:   /zague → /security-review → Gate → Deploy
 
 [Z] indica skills ativas. Sem [Z] = digitar /zague manualmente.
