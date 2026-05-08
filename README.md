@@ -31,6 +31,7 @@ irm https://raw.githubusercontent.com/ferzague/zague-plugin/main/plugins/zague/h
 |-------|---------|---------|
 | **ZAGUE** | `/zague` | Engineering protocol — approval gate, anti-loop, 5-Why, deploy checklist |
 | **ARQUITETO** | `/arquiteto` | 8-phase architecture — ADR, multi-perspective review, adversarial self-review |
+| **SIMPLIFY** | `/simplify` | Post-execution review — DRY, readability, efficiency, robustness. No new features. |
 | **CAVEMAN** | `/caveman` | 65-75% token compression — terse responses, full technical accuracy |
 
 **Auto-loads on every session** — `[Z]` badge confirms skills are active.
@@ -100,6 +101,15 @@ Execute → /simplify → Deploy → Update AUDIT
 - **ADR Templates**: Architectural Decision Records for important decisions
 - **Adversarial Self-Review**: attack your own code before declaring done
 - **Pragmatic Enforcer**: Pragmatic Score = Necessity/Complexity, target > 1.5
+
+### /simplify — Post-Execution Review
+- **Scope**: only files changed in the current task — never touches unrelated code
+- **DRY**: removes duplicated logic, magic strings, dead code
+- **Readability**: renames confusing variables, splits large functions, removes unnecessary comments
+- **Efficiency**: fixes N+1 queries, sequential awaits, repeated recalculations
+- **Robustness**: adds null guards, fixes empty catches, types `any` → proper types
+- **YAGNI**: removes unused params, inlines single-use abstractions
+- **Limits**: no new features, no architecture changes, no renaming public APIs without Gate
 
 ### /caveman — Token Compression
 - **Modes**: lite / full (default) / ultra

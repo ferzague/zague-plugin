@@ -17,9 +17,10 @@ mkdir -p "$COMMANDS_DIR"
 curl -fsSL "$BASE_URL/skills/zague/SKILL.md"     -o "$COMMANDS_DIR/zague.md"
 curl -fsSL "$BASE_URL/skills/arquiteto/SKILL.md" -o "$COMMANDS_DIR/arquiteto.md"
 curl -fsSL "$BASE_URL/skills/caveman/SKILL.md"   -o "$COMMANDS_DIR/caveman.md"
+curl -fsSL "$BASE_URL/skills/simplify/SKILL.md"  -o "$COMMANDS_DIR/simplify.md"
 curl -fsSL "$BASE_URL/hooks/startup.py"          -o "$CLAUDE_DIR/startup.py"
 
-echo "Skills installed: zague, arquiteto, caveman"
+echo "Skills installed: zague, arquiteto, caveman, simplify"
 
 # Patch settings.json with SessionStart + UserPromptSubmit hooks
 python3 - <<'EOF'
@@ -103,7 +104,7 @@ fi
 echo ""
 echo "Verifying installation..."
 ERRORS=0
-for f in "$COMMANDS_DIR/zague.md" "$COMMANDS_DIR/arquiteto.md" "$COMMANDS_DIR/caveman.md" "$CLAUDE_DIR/startup.py"; do
+for f in "$COMMANDS_DIR/zague.md" "$COMMANDS_DIR/arquiteto.md" "$COMMANDS_DIR/caveman.md" "$COMMANDS_DIR/simplify.md" "$CLAUDE_DIR/startup.py"; do
     if [ -f "$f" ]; then
         echo "  [OK] $f"
     else

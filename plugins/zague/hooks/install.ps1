@@ -17,6 +17,7 @@ $files = @{
     "skills/zague/SKILL.md"     = "$CommandsDir\zague.md"
     "skills/arquiteto/SKILL.md" = "$CommandsDir\arquiteto.md"
     "skills/caveman/SKILL.md"   = "$CommandsDir\caveman.md"
+    "skills/simplify/SKILL.md"  = "$CommandsDir\simplify.md"
     "hooks/startup.py"          = "$ClaudeDir\startup.py"
 }
 
@@ -25,7 +26,7 @@ foreach ($src in $files.Keys) {
     Invoke-WebRequest -Uri "$BaseUrl/$src" -OutFile $dest -UseBasicParsing
 }
 
-Write-Host "Skills installed: zague, arquiteto, caveman" -ForegroundColor Green
+Write-Host "Skills installed: zague, arquiteto, caveman, simplify" -ForegroundColor Green
 
 # Patch settings.json
 $startupPath = "$ClaudeDir\startup.py" -replace '\\', '/'
@@ -121,6 +122,7 @@ $checkFiles = @(
     "$CommandsDir\zague.md",
     "$CommandsDir\arquiteto.md",
     "$CommandsDir\caveman.md",
+    "$CommandsDir\simplify.md",
     "$ClaudeDir\startup.py"
 )
 foreach ($f in $checkFiles) {
