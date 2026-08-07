@@ -14,7 +14,8 @@
   "skills": [
     "./skills/zague/SKILL.md",
     "./skills/arquiteto/SKILL.md",
-    "./skills/caveman/SKILL.md"
+    "./skills/caveman/SKILL.md",
+    "./skills/simplify/SKILL.md"
   ],
   "hooks": {
     "SessionStart": "./hooks/startup.py"

@@ -14,6 +14,7 @@ CONTEXT = """
 SKILLS CARREGADAS:
   /zague      → Protocolo obrigatorio antes de toda tarefa
   /arquiteto  → 8 fases + ADR + adversarial review (features novas)
+  /simplify   → Revisao pos-execucao: DRY, legibilidade, eficiencia, robustez
   /caveman    → Respostas terse, 65-75% menos tokens
 
 REGRAS ABSOLUTAS:

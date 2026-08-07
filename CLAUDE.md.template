@@ -1,0 +1,70 @@
+# CLAUDE.md — Project Context
+
+> Lido pelo /arquiteto na FASE 1. Mantenha atualizado.
+> Copie para a raiz do seu projeto como `CLAUDE.md`.
+
+---
+
+## Projeto
+
+**Nome**: [nome do projeto]
+**Descricao**: [o que faz em 1-2 frases]
+**Stack**: [ex: Next.js 14 + Prisma + PostgreSQL + Tailwind]
+**Ambiente**: [ex: Node 20, PM2, Ubuntu 22.04]
+
+---
+
+## Estrutura
+
+```
+/
+├── src/          # [descrever]
+├── prisma/       # schema + migrations
+├── public/       # assets estaticos
+└── ...
+```
+
+---
+
+## Regras do Projeto
+
+- [ex: Nunca usar `any` em TypeScript]
+- [ex: Todo fetch precisa de res.ok check]
+- [ex: Migrations sempre com backup antes]
+- [ex: PM2 para processos em producao]
+
+---
+
+## Variaveis de Ambiente
+
+| Variavel | Descricao | Obrigatoria |
+|----------|-----------|-------------|
+| DATABASE_URL | Connection string PostgreSQL | Sim |
+| ... | ... | ... |
+
+---
+
+## Comandos Importantes
+
+```bash
+npm run dev      # desenvolvimento local
+npm run build    # build producao
+npm run test     # testes
+npx prisma migrate dev   # migrations
+pm2 restart all  # restart producao
+```
+
+---
+
+## Decisoes Tecnicas (ADRs)
+
+| ADR | Titulo | Status | Data |
+|-----|--------|--------|------|
+| ADR-001 | [ex: Usar Prisma em vez de Drizzle] | ACEITO | YYYY-MM-DD |
+
+---
+
+## Contexto para o Claude
+
+[Qualquer informacao que o Claude precisa saber para trabalhar neste projeto:
+problemas conhecidos, areas de risco, coisas para nunca fazer, etc.]

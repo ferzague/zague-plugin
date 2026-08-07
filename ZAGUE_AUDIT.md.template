@@ -1,0 +1,28 @@
+# ZAGUE Audit Log
+
+> Mantido pelo protocolo /zague. Atualizar ao fim de cada tarefa.
+> Copie este arquivo para a raiz do seu projeto como `ZAGUE_AUDIT.md`.
+
+---
+
+## CORRIGIDO
+
+| Data | Tarefa | Solucao | Arquivos Tocados |
+|------|--------|---------|------------------|
+| -    | -      | -       | -                |
+
+---
+
+## PENDENTE
+
+| Data | Tarefa | Bloqueio |
+|------|--------|----------|
+| -    | -      | -        |
+
+---
+
+## ERROS CONHECIDOS
+
+| Data | Erro | Contexto | Status |
+|------|------|----------|--------|
+| -    | -    | -        | -      |
